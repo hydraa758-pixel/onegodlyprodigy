@@ -39,7 +39,7 @@ export const Footer: React.FC = () => {
                   className="w-11 h-11 rounded-full glass flex items-center justify-center text-cream hover:text-[#FF0000] hover:border-[#FF0000]/30 hover:bg-[#FF0000]/5 transition-all"
                   title="YouTube"
                 >
-                  <TvMinimalPlay className="w-5 h-5 animate-pulse-slow" />
+                  <TvMinimalPlay className="w-5 h-5 animate-pulse-slow" strokeWidth={2.75} />
                 </a>
                 <a 
                   href="https://www.tiktok.com/@one.godly.prodigy?_r=1&_t=ZP-93SSxF3ry3C" 
@@ -48,21 +48,21 @@ export const Footer: React.FC = () => {
                   className="w-11 h-11 rounded-full glass flex items-center justify-center text-cream hover:text-[#00f2fe] hover:border-[#00f2fe]/30 hover:bg-[#00f2fe]/5 transition-all"
                   title="TikTok"
                 >
-                  <Video className="w-5 h-5" />
+                  <Video className="w-5 h-5" strokeWidth={2.75} />
                 </a>
                 <a 
                   href="#" 
                   className="w-11 h-11 rounded-full glass flex items-center justify-center text-cream/40 cursor-not-allowed hover:bg-white/5 transition-all"
                   title="Spotify (Coming Soon)"
                 >
-                  <Music className="w-5 h-5" />
+                  <Music className="w-5 h-5" strokeWidth={2.75} />
                 </a>
                 <a 
                   href="#" 
                   className="w-11 h-11 rounded-full glass flex items-center justify-center text-cream/40 cursor-not-allowed hover:bg-white/5 transition-all"
                   title="Apple Music (Coming Soon)"
                 >
-                  <Apple className="w-5 h-5" />
+                  <Apple className="w-5 h-5" strokeWidth={2.75} />
                 </a>
               </div>
             </div>
